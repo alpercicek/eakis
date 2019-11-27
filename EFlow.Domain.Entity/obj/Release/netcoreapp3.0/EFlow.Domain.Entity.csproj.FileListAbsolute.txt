@@ -1,0 +1,8 @@
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\bin\Release\netcoreapp3.0\EFlow.Domain.Entity.deps.json
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\bin\Release\netcoreapp3.0\EFlow.Domain.Entity.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\bin\Release\netcoreapp3.0\EFlow.Domain.Entity.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\obj\Release\netcoreapp3.0\EFlow.Domain.Entity.csprojAssemblyReference.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\obj\Release\netcoreapp3.0\EFlow.Domain.Entity.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\obj\Release\netcoreapp3.0\EFlow.Domain.Entity.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\obj\Release\netcoreapp3.0\EFlow.Domain.Entity.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Entity\obj\Release\netcoreapp3.0\EFlow.Domain.Entity.pdb

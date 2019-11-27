@@ -1,0 +1,677 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Project\\eakis.com\\eakis\\EFlow.UI\\EFlow.UI.csproj": {}
+  },
+  "projects": {
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj",
+        "projectName": "EFlow.Core",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "FluentNHibernate": {
+              "target": "Package",
+              "version": "[2.1.2, )"
+            },
+            "Microsoft.AspNetCore.Http": {
+              "target": "Package",
+              "version": "[2.2.2, )"
+            },
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Http.Extensions": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Http.Features": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.2.6, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[12.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj",
+        "projectName": "EFlow.Domain.Definations",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj",
+        "projectName": "EFlow.Domain.Entity",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj",
+        "projectName": "EFlow.Domain.Map",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "FluentNHibernate": {
+              "target": "Package",
+              "version": "[2.1.2, )"
+            },
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.2.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj",
+        "projectName": "EFlow.Domain.Repositories",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.2.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\EFlow.Domain.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\EFlow.Domain.Services.csproj",
+        "projectName": "EFlow.Domain.Services",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\EFlow.Domain.Services.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj",
+        "projectName": "EFlow.Domain.Utility",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Utility\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "Microsoft.AspNetCore.Mvc.ViewFeatures": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj",
+        "projectName": "EFlow.Infrastructure.Database",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "FluentNHibernate": {
+              "target": "Package",
+              "version": "[2.1.2, )"
+            },
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.2.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Project\\eakis.com\\eakis\\EFlow.UI\\EFlow.UI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Project\\eakis.com\\eakis\\EFlow.UI\\EFlow.UI.csproj",
+        "projectName": "EFlow.UI",
+        "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.UI\\EFlow.UI.csproj",
+        "packagesPath": "C:\\Users\\CICEK\\.nuget\\packages\\",
+        "outputPath": "D:\\Project\\eakis.com\\eakis\\EFlow.UI\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\CICEK\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "netcoreapp3.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "netcoreapp3.0": {
+            "projectReferences": {
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Core\\EFlow.Core.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Map\\EFlow.Domain.Map.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\EFlow.Domain.Services.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Domain.Services\\EFlow.Domain.Services.csproj"
+              },
+              "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj": {
+                "projectPath": "D:\\Project\\eakis.com\\eakis\\EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "netcoreapp3.0": {
+          "dependencies": {
+            "AspNet.Security.OAuth.LinkedIn": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "FluentNHibernate": {
+              "target": "Package",
+              "version": "[2.1.2, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Microsoft.Extensions.Logging.Debug": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[3.0.0, )"
+            },
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.2.6, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.7.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.0.100\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

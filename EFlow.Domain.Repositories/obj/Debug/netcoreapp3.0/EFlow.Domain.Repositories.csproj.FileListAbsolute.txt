@@ -1,0 +1,15 @@
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.deps.json
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.pdb
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.deps.json
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\bin\Debug\netcoreapp3.0\EFlow.Domain.Repositories.pdb
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.csprojAssemblyReference.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.AssemblyInfoInputs.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.AssemblyInfo.cs
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Repositories\obj\Debug\netcoreapp3.0\EFlow.Domain.Repositories.pdb

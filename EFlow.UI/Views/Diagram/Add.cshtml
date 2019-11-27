@@ -1,0 +1,169 @@
+﻿@model EFlow.Domain.Entity.Diagram
+@{
+    ViewData["Title"] = "Add";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<script src="~/Content/js/jquery.min.js"></script>
+<!-- Latest compiled JavaScript -->
+<script src="~/Content/js/bootstrap.min.js"></script>
+<script src="~/Content/js/raphael-min.js"></script>
+<script src="~/Content/js/jquery.min.js"></script>
+<script src="~/Content/js/jquery.modal.min.js"></script>
+<link rel="~/stylesheet" href="~/Content/css/jquery.modal.min.css">
+
+<script src="~/Content/js/mermaidy.js"></script>
+<link rel="stylesheet" href="~/Content/css/mermaidy.forest.css">
+
+<script src="~/Content/mermaidSegame.js"></script>
+<style type="text/css">
+    .end-element {
+        background-color: #FFCCFF;
+    }
+
+    .active {
+        font-weight: bold !important;
+    }
+
+    ol.operationContainer li {
+        cursor: pointer;
+    }
+
+    .flowchartt {
+        cursor: pointer;
+    }
+
+    #mermaidChart0 {
+        height: -webkit-fill-available !important;
+        width: 1000px;
+    }
+</style>
+
+<div class="app-title">
+    <div>
+        <h1><i class="fa fa-edit"></i> Diyagramlar</h1>
+        <p>Diyagram Ekle</p>
+    </div>
+    <ul class="app-breadcrumb breadcrumb">
+        <li class="breadcrumb-item"><i class="fa fa-home fa-lg"></i></li>
+        <li class="breadcrumb-item"><a href="@Url.Content("~/Diagram/List/")">Diyagram Listesi</a></li>
+        <li class="breadcrumb-item">Diyagram Ekle</li>
+    </ul>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        @using (Html.BeginForm("Add", "Diagram", FormMethod.Post))
+        {
+            <textarea id="code" style="width: 100%;display:none" rows="11" hidden="hidden">graph TB</textarea>
+
+            <div class="tile">
+                <div class="row">
+                    <div class="col-md-4">
+                        <div id="flowFormControl">
+                            <div class="form-group">
+                                <label class="col-form-label" for="inputDefault">Akış Adı</label>
+                                <input type="text" name="flowName" id="flowName" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="col-form-label" for="inputDefault">İşlem Tipi</label>
+                                <select name="diagramType" id="diagramType" class="form-control">
+                                    <option value="start">Başlangıç</option>
+                                    <option value="end">Bitirme</option>
+                                    <option value="operation">Operasyon</option>
+                                    <option value="condition">Karar Verme</option>
+                                    <option value="return">Geri Döndür</option>
+                                </select>
+                            </div>
+                            <div class="form-group" id="subDiagramDiv" style="display:none">
+                                <label class="col-form-label" for="inputDefault">Karar Tipi</label>
+                                <select name="subDiagramType" id="subDiagramType" class="form-control">
+                                    <option value="question">Soru</option>
+                                    <option value="yes">Olumlu Karar (Operasyon)</option>
+                                    <option value="no">Olumsuz Karar (Operasyon)</option>
+                                    <option value="yesreturn">Olumlu Karar (Geri Döndürme)</option>
+                                    <option value="noreturn">Olumsuz Karar (Geri Döndürme)</option>
+                                </select>
+                            </div>
+                            <div class="form-group" id="flowOperationListDiv" style="display:none">
+                                <label class="col-form-label" for="inputDefault">İş Listesi</label>
+                                <select name="flowOperationList" id="flowOperationList" class="form-control"></select>
+                            </div>
+                            <div class="form-group" id="diagramTextDiv" style="margin-top:10px">
+                                <label class="col-form-label" for="inputDefault">Açıklama</label>
+                                <input type="text" name="diagramText" id="diagramText" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label class="col-form-label" for="inputDefault">Arka Plan Rengi</label>
+                                <input type="color" class="form-control" id="colorControl" name="head" value="#e66465">
+                            </div>
+                            <div class="form-group" style="margin-top:10px;">
+                                <input type="button" id="diagramAdd" value="Ekle" onclick="diagramAddItem()" class="form-control" style="background: #9ccce4;font-weight: bold;">
+                            </div>
+
+                      
+                        </div>
+
+                        <div>
+                            <div class="form-group">
+                                <label style="margin-left:15px">İş Akışı</label>
+                                <div style="margin-left:15px;background-color:#DCDCDC;height:250px">
+                                    <ol id="operation" class="operationContainer"></ol>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="row">
+
+                                    <div style="margin-left: 55px;margin-top: 10px;">
+                                        <button id="run" style="background: rgb(156, 228, 188); font-weight: bold; display: none;" class="form-control" type="button" onclick="flowChartCreate()">Kaydet</button>
+                                        <button id="startGame" style="background: #9ce4bc;font-weight: bold; " class="form-control" type="button">Oyuna Başla</button>
+                                        <button id="endGame" style="background: #9ce4bc;font-weight: bold; display: none;" class="form-control" type="button">Oyunu Bitir</button>
+                                    </div>
+
+
+                                    <div style="margin-top: 10px;">
+                                        <button id="btnReload" style="background: #e4d49c;font-weight: bold; display: none" type="button" class="form-control" onclick="location.reload()">Sıfırla</button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="col-md-4">
+
+                        <div class="row" style="height:1000px !important; width:1000px !important; max-width:1000px !important;">
+                            <div id="effect">
+                                <div id="canvas" class="mermaid" style="height:1000px !important; width:1000px !important; max-width:1000px !important;"></div>
+
+                            </div>
+                        </div>
+                        <div>
+
+                            <div id="scoreDiv" class="row" style="font-size: 25px;margin:100px 0px 0px 200px;display: none">
+                                <label>Oyun Skoru: </label>
+                                <label id="score">0</label>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+                <div class="tile-footer">
+                    <button class="btn btn-primary" type="submit">Kaydet</button>
+                </div>
+
+
+            </div>
+        }
+    </div>
+
+</div>
+
+
+
+

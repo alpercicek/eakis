@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.0": {
+      "EFlow.Domain.Definations/1.0.0": {
+        "runtime": {
+          "EFlow.Domain.Definations.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "EFlow.Domain.Definations/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

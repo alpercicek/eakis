@@ -1,0 +1,57 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.0</TargetFramework>
+    <UserSecretsId>6a849ed7-5c9e-4f7a-9e76-79cbe70ac35d</UserSecretsId>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <CodeAnalysisRuleSet>EFlow.UI.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <CodeAnalysisRuleSet>EFlow.UI.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Content\images\-team-member-1.svg" />
+    <None Remove="Content\images\-team-member-2.svg" />
+    <None Remove="Content\images\-team-member-3.svg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AspNet.Security.OAuth.LinkedIn" Version="3.0.0" />
+    <PackageReference Include="FluentNHibernate" Version="2.1.2" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.0.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="3.0.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="3.0.0" />
+    <PackageReference Include="NHibernate" Version="5.2.6" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EFlow.Core\EFlow.Core.csproj" />
+    <ProjectReference Include="..\EFlow.Domain.Definations\EFlow.Domain.Definations.csproj" />
+    <ProjectReference Include="..\EFlow.Domain.Entity\EFlow.Domain.Entity.csproj" />
+    <ProjectReference Include="..\EFlow.Domain.Map\EFlow.Domain.Map.csproj" />
+    <ProjectReference Include="..\EFlow.Domain.Repositories\EFlow.Domain.Repositories.csproj" />
+    <ProjectReference Include="..\EFlow.Domain.Services\EFlow.Domain.Services.csproj" />
+    <ProjectReference Include="..\EFlow.Infrastructure.Database\EFlow.Infrastructure.Database.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Content\libs\" />
+  </ItemGroup>
+
+</Project>

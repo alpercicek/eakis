@@ -1,0 +1,16 @@
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.deps.json
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.csprojAssemblyReference.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.deps.json
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\bin\Debug\netcoreapp3.0\EFlow.Domain.Definations.pdb
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.csprojAssemblyReference.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.AssemblyInfoInputs.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.AssemblyInfo.cs
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Definations\obj\Debug\netcoreapp3.0\EFlow.Domain.Definations.pdb

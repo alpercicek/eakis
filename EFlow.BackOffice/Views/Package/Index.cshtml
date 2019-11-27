@@ -1,0 +1,63 @@
+﻿@using EFlow.Domain.Entity;
+@model Package[]
+
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="app-title">
+    <div>
+        <h1><i class="fa fa-edit"></i> Paketler</h1>
+    </div>
+    <ul class="app-breadcrumb breadcrumb">
+        <li class="breadcrumb-item"><i class="fa fa-home fa-lg"></i></li>
+        <li class="breadcrumb-item">Paketler</li>
+    </ul>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <div class="tile">
+            <div class="tile-body">
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered" id="packageTable">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Paket Tipi</th>
+                                <th>Başlık Açıklaması</th>
+                                <th>Detylı Açıklama</th>
+                                <th>Geçerlilik Süresi</th>
+                                <th>Fiyat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                            <tr>
+                                <td>
+                                    <span class="recIdclass" style="display:none;">@item.RecId</span>
+                                    <div class="btn-group">
+                                        <a class="btn btn-primary" href="@Url.Content("~/Package/EditPackage/"+item.RecId)"><i class="fa fa-lg fa-edit"></i></a>                                        
+                                        <a class="btn btn-primary" href="@Url.Content("~/Package/DeletePackage/"+item.RecId)"><i class="fa fa-lg fa-trash"></i></a>
+                                    </div>
+                                </td>
+                                <td>@item.PackageType </td>
+                                <td>@item.HeaderText</td>
+                                <td>@item.DetailText</td>
+                                <td>@item.ValidityDate</td>
+                                <td>@item.Price</td>
+                            </tr>   
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="tile-footer">
+                <a class="btn btn-primary icon-btn" href="@Url.Content("~/Package/AddPackage/")"><i class="fa fa-plus"></i>Add Item	</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+

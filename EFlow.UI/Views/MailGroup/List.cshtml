@@ -1,0 +1,72 @@
+﻿@model EFlow.Domain.Entity.MailGroup[]
+@{
+    ViewData["Title"] = "List";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="app-title">
+    <div>
+        <h1><i class="fa fa-edit"></i> Mail Grupları</h1>
+    </div>
+    <ul class="app-breadcrumb breadcrumb">
+        <li class="breadcrumb-item"><i class="fa fa-home fa-lg"></i></li>
+        <li class="breadcrumb-item">Mail Grupları</li>
+    </ul>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <div class="tile">
+            <div class="tile-title">
+                <a class="btn btn-primary icon-btn" href="@Url.Content("~/MailGroup/Add/")"><i class="fa fa-plus"></i>Yeni Mail Listesi</a>
+            </div>
+            <div class="tile-body">
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered" id="packageTable">
+                        <thead>
+                            <tr>
+                                <th>Kodu</th>
+                                <th>Adı</th>
+                                <th>Tanımlı Mail Adeti</th>
+                                <td>Kullanımda</td>
+                                <td></td>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                                <tr>
+                                    <td>@item.Code </td>
+                                    <td>@item.Name</td>
+                                    <td>@item.MailAddress?.Split(";").Where(x=>!string.IsNullOrEmpty(x)).Count()</td>
+                                    <td>
+                                        @if (item.InUse)
+                                        {
+                                            @Html.Raw("Evet")
+                                        }
+                                        else
+                                        {
+                                            @Html.Raw("Hayır")
+                                        }
+                                    </td>
+                                    <td>
+                                        <span class="recIdclass" style="display:none;">@item.RecId</span>
+                                        <div class="btn-group">
+                                            <a class="btn btn-primary" href="@Url.Content("~/MailGroup/Edit/"+item.RecId)"><i class="fa fa-lg fa-edit"></i></a>
+                                            <a class="btn btn-primary" href="@Url.Content("~/MailGroup/Delete/"+item.RecId)"><i class="fa fa-lg fa-trash"></i></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+

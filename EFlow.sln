@@ -1,0 +1,168 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29418.71
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.UI", "EFlow.UI\EFlow.UI.csproj", "{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presantation", "Presantation", "{1AE5B416-D18D-4B30-AB9C-0306272B6E76}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Common", "Common", "{A47F7FB5-2FC2-47F4-98F8-52387C89DADD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Core", "EFlow.Core\EFlow.Core.csproj", "{B14B8892-E31D-4038-A1EF-C57CBA927160}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Library", "Library", "{95D1DB13-BA0C-4A80-B8A1-186E95EAD7C3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{3E6770D6-4645-487C-A1B6-E9919495AB88}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Repository", "Repository", "{F068B768-10EC-44AA-B22B-F9AEE5CD1EAA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{6926CBE2-5C49-4EC7-A850-922469718748}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Entity", "EFlow.Domain.Entity\EFlow.Domain.Entity.csproj", "{48FF4CCB-1140-4892-8764-452F9C0FF320}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Services", "EFlow.Domain.Services\EFlow.Domain.Services.csproj", "{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Repositories", "EFlow.Domain.Repositories\EFlow.Domain.Repositories.csproj", "{B4D4376F-57B0-4C97-A32B-07E4E2E69B47}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Definations", "EFlow.Domain.Definations\EFlow.Domain.Definations.csproj", "{7927DCC9-F3D9-4C24-814C-FAD76FBC0802}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Map", "EFlow.Domain.Map\EFlow.Domain.Map.csproj", "{B0FB3733-D5CC-4AAA-88F1-D8A09258E269}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{9EC2C0AF-93CC-432B-94E6-3FB5DE391F5C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Infrastructure.Database", "EFlow.Infrastructure.Database\EFlow.Infrastructure.Database.csproj", "{408A1DE5-C175-4BB6-8296-12DB77E6D727}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.BackOffice", "EFlow.BackOffice\EFlow.BackOffice.csproj", "{D11499B5-DF22-48CA-83E8-A6DB52E31BF5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utility", "Utility", "{8334F381-CBC0-4901-B6BC-71D430F86F82}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "EFlow.Domain.Utility", "EFlow.Domain.Utility\EFlow.Domain.Utility.csproj", "{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EFlow.Domain.Logger", "EFlow.Domain.Logger\EFlow.Domain.Logger.csproj", "{09AB89AC-0382-4F3F-9331-B7C6F1A718E6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B14B8892-E31D-4038-A1EF-C57CBA927160}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B14B8892-E31D-4038-A1EF-C57CBA927160}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B14B8892-E31D-4038-A1EF-C57CBA927160}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B14B8892-E31D-4038-A1EF-C57CBA927160}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48FF4CCB-1140-4892-8764-452F9C0FF320}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48FF4CCB-1140-4892-8764-452F9C0FF320}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48FF4CCB-1140-4892-8764-452F9C0FF320}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48FF4CCB-1140-4892-8764-452F9C0FF320}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4D4376F-57B0-4C97-A32B-07E4E2E69B47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4D4376F-57B0-4C97-A32B-07E4E2E69B47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4D4376F-57B0-4C97-A32B-07E4E2E69B47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4D4376F-57B0-4C97-A32B-07E4E2E69B47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7927DCC9-F3D9-4C24-814C-FAD76FBC0802}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7927DCC9-F3D9-4C24-814C-FAD76FBC0802}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7927DCC9-F3D9-4C24-814C-FAD76FBC0802}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7927DCC9-F3D9-4C24-814C-FAD76FBC0802}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B0FB3733-D5CC-4AAA-88F1-D8A09258E269}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B0FB3733-D5CC-4AAA-88F1-D8A09258E269}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B0FB3733-D5CC-4AAA-88F1-D8A09258E269}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B0FB3733-D5CC-4AAA-88F1-D8A09258E269}.Release|Any CPU.Build.0 = Release|Any CPU
+		{408A1DE5-C175-4BB6-8296-12DB77E6D727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{408A1DE5-C175-4BB6-8296-12DB77E6D727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{408A1DE5-C175-4BB6-8296-12DB77E6D727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{408A1DE5-C175-4BB6-8296-12DB77E6D727}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D11499B5-DF22-48CA-83E8-A6DB52E31BF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D11499B5-DF22-48CA-83E8-A6DB52E31BF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D11499B5-DF22-48CA-83E8-A6DB52E31BF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D11499B5-DF22-48CA-83E8-A6DB52E31BF5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09AB89AC-0382-4F3F-9331-B7C6F1A718E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09AB89AC-0382-4F3F-9331-B7C6F1A718E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09AB89AC-0382-4F3F-9331-B7C6F1A718E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09AB89AC-0382-4F3F-9331-B7C6F1A718E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8BF4FBA1-83DE-4E74-9B75-826FCBA5E0BE} = {1AE5B416-D18D-4B30-AB9C-0306272B6E76}
+		{B14B8892-E31D-4038-A1EF-C57CBA927160} = {A47F7FB5-2FC2-47F4-98F8-52387C89DADD}
+		{3E6770D6-4645-487C-A1B6-E9919495AB88} = {95D1DB13-BA0C-4A80-B8A1-186E95EAD7C3}
+		{F068B768-10EC-44AA-B22B-F9AEE5CD1EAA} = {95D1DB13-BA0C-4A80-B8A1-186E95EAD7C3}
+		{6926CBE2-5C49-4EC7-A850-922469718748} = {95D1DB13-BA0C-4A80-B8A1-186E95EAD7C3}
+		{48FF4CCB-1140-4892-8764-452F9C0FF320} = {3E6770D6-4645-487C-A1B6-E9919495AB88}
+		{59238F55-9CF2-4EB8-9C6A-AE11EA86B8C9} = {6926CBE2-5C49-4EC7-A850-922469718748}
+		{B4D4376F-57B0-4C97-A32B-07E4E2E69B47} = {F068B768-10EC-44AA-B22B-F9AEE5CD1EAA}
+		{7927DCC9-F3D9-4C24-814C-FAD76FBC0802} = {3E6770D6-4645-487C-A1B6-E9919495AB88}
+		{B0FB3733-D5CC-4AAA-88F1-D8A09258E269} = {3E6770D6-4645-487C-A1B6-E9919495AB88}
+		{408A1DE5-C175-4BB6-8296-12DB77E6D727} = {9EC2C0AF-93CC-432B-94E6-3FB5DE391F5C}
+		{D11499B5-DF22-48CA-83E8-A6DB52E31BF5} = {1AE5B416-D18D-4B30-AB9C-0306272B6E76}
+		{8334F381-CBC0-4901-B6BC-71D430F86F82} = {95D1DB13-BA0C-4A80-B8A1-186E95EAD7C3}
+		{11BA8DCE-198A-4E05-8F4C-F80CF01CCA3E} = {8334F381-CBC0-4901-B6BC-71D430F86F82}
+		{09AB89AC-0382-4F3F-9331-B7C6F1A718E6} = {3E6770D6-4645-487C-A1B6-E9919495AB88}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBC1E5CC-76EC-4084-A3A5-BC943152A10A}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 12
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://2a-tfs.visualstudio.com/
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = EFlow.UI\\EFlow.UI.csproj
+		SccProjectTopLevelParentUniqueName1 = EFlow.sln
+		SccProjectName1 = EFlow.UI
+		SccLocalPath1 = EFlow.UI
+		SccProjectUniqueName2 = EFlow.Core\\EFlow.Core.csproj
+		SccProjectTopLevelParentUniqueName2 = EFlow.sln
+		SccProjectName2 = EFlow.Core
+		SccLocalPath2 = EFlow.Core
+		SccProjectUniqueName3 = EFlow.Domain.Entity\\EFlow.Domain.Entity.csproj
+		SccProjectTopLevelParentUniqueName3 = EFlow.sln
+		SccProjectName3 = EFlow.Domain.Entity
+		SccLocalPath3 = EFlow.Domain.Entity
+		SccProjectUniqueName4 = EFlow.Domain.Services\\EFlow.Domain.Services.csproj
+		SccProjectTopLevelParentUniqueName4 = EFlow.sln
+		SccProjectName4 = EFlow.Domain.Services
+		SccLocalPath4 = EFlow.Domain.Services
+		SccProjectUniqueName5 = EFlow.Domain.Repositories\\EFlow.Domain.Repositories.csproj
+		SccProjectTopLevelParentUniqueName5 = EFlow.sln
+		SccProjectName5 = EFlow.Domain.Repositories
+		SccLocalPath5 = EFlow.Domain.Repositories
+		SccProjectUniqueName6 = EFlow.Domain.Definations\\EFlow.Domain.Definations.csproj
+		SccProjectTopLevelParentUniqueName6 = EFlow.sln
+		SccProjectName6 = EFlow.Domain.Definations
+		SccLocalPath6 = EFlow.Domain.Definations
+		SccProjectUniqueName7 = EFlow.Domain.Map\\EFlow.Domain.Map.csproj
+		SccProjectTopLevelParentUniqueName7 = EFlow.sln
+		SccProjectName7 = EFlow.Domain.Map
+		SccLocalPath7 = EFlow.Domain.Map
+		SccProjectUniqueName8 = EFlow.Infrastructure.Database\\EFlow.Infrastructure.Database.csproj
+		SccProjectTopLevelParentUniqueName8 = EFlow.sln
+		SccProjectName8 = EFlow.Infrastructure.Database
+		SccLocalPath8 = EFlow.Infrastructure.Database
+		SccProjectUniqueName9 = EFlow.BackOffice\\EFlow.BackOffice.csproj
+		SccProjectTopLevelParentUniqueName9 = EFlow.sln
+		SccProjectName9 = EFlow.BackOffice
+		SccLocalPath9 = EFlow.BackOffice
+		SccProjectUniqueName10 = EFlow.Domain.Utility\\EFlow.Domain.Utility.csproj
+		SccProjectTopLevelParentUniqueName10 = EFlow.sln
+		SccProjectName10 = EFlow.Domain.Utility
+		SccLocalPath10 = EFlow.Domain.Utility
+		SccProjectUniqueName11 = EFlow.Domain.Logger\\EFlow.Domain.Logger.csproj
+		SccProjectTopLevelParentUniqueName11 = EFlow.sln
+		SccProjectName11 = EFlow.Domain.Logger
+		SccLocalPath11 = EFlow.Domain.Logger
+	EndGlobalSection
+EndGlobal

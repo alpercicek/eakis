@@ -1,0 +1,60 @@
+﻿@model EFlow.Domain.Entity.Diagram[]
+@{
+    ViewData["Title"] = "List";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="app-title">
+    <div>
+        <h1><i class="fa fa-edit"></i> Diyagramlar</h1>
+    </div>
+    <ul class="app-breadcrumb breadcrumb">
+        <li class="breadcrumb-item"><i class="fa fa-home fa-lg"></i></li>
+        <li class="breadcrumb-item">Diyagramlar</li>
+    </ul>
+</div>
+<div class="row">
+    <div class="col-md-12">
+        <div class="tile">
+            <div class="tile-title">
+                <a class="btn btn-primary icon-btn" href="@Url.Content("~/Diagram/Add/")"><i class="fa fa-plus"></i>Yeni Diyagram</a>
+            </div>
+            <div class="tile-body">
+                <div class="table-responsive">
+                    <table class="table table-hover table-bordered" id="packageTable">
+                        <thead>
+                            <tr>
+                                <th>Tip</th>
+                                <th>Diagram Adı</th>
+                                <th>Grup</th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model)
+                            {
+                            <tr>
+                                
+                                <td>@item.DiagramType</td>
+                                <td>@item.DiagramName</td>
+                                <td>@item.DiagramGroupId</td>
+                                <td>
+                                    <div class="btn-group">
+                                        <a class="btn btn-primary" href="@Url.Content("~/Diagram/Edit/"+item.RecId)"><i class="fa fa-lg fa-edit"></i></a>
+                                        <a class="btn btn-primary" href="@Url.Content("~/Diagram/Delete/"+item.RecId)"><i class="fa fa-lg fa-trash"></i></a>
+                                    </div>
+                                </td>
+                            </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+

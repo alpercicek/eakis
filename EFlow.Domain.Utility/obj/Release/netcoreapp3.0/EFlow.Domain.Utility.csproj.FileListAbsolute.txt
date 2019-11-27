@@ -1,0 +1,13 @@
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Domain.Utility.deps.json
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Domain.Utility.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Domain.Utility.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Core.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Domain.Definations.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Core.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\bin\Release\netcoreapp3.0\EFlow.Domain.Definations.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.csprojAssemblyReference.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.csproj.CopyComplete
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Utility\obj\Release\netcoreapp3.0\EFlow.Domain.Utility.pdb

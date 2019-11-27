@@ -1,0 +1,11 @@
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.csprojAssemblyReference.cache
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Services\bin\Debug\netcoreapp3.0\EFlow.Services.deps.json
+C:\SourceControl2A\EFlow\EFlow.Services\bin\Debug\netcoreapp3.0\EFlow.Services.dll
+C:\SourceControl2A\EFlow\EFlow.Services\bin\Debug\netcoreapp3.0\EFlow.Services.pdb
+C:\SourceControl2A\EFlow\EFlow.Services\bin\Debug\netcoreapp3.0\EFlow.Core.dll
+C:\SourceControl2A\EFlow\EFlow.Services\bin\Debug\netcoreapp3.0\EFlow.Core.pdb
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.csproj.CopyComplete
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.dll
+C:\SourceControl2A\EFlow\EFlow.Services\obj\Debug\netcoreapp3.0\EFlow.Services.pdb

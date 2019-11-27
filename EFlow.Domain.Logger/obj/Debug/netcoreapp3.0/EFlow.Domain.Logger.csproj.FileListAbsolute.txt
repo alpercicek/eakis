@@ -1,0 +1,16 @@
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.deps.json
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.AssemblyInfoInputs.cache
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.AssemblyInfo.cs
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.dll
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.pdb
+C:\SourceControl2A\EFlow\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.csprojAssemblyReference.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.deps.json
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\bin\Debug\netcoreapp3.0\EFlow.Domain.Logger.pdb
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.csprojAssemblyReference.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.AssemblyInfoInputs.cache
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.AssemblyInfo.cs
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.dll
+D:\Project\eakis.com\eakis\EFlow.Domain.Logger\obj\Debug\netcoreapp3.0\EFlow.Domain.Logger.pdb
