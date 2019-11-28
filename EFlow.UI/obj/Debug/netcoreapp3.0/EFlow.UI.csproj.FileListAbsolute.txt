@@ -430,8 +430,6 @@ D:\Project\eakis.com\eakis\EFlow.UI\bin\Debug\netcoreapp3.0\EFlow.Domain.Utility
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.csprojAssemblyReference.cache
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\staticwebassets\EFlow.UI.StaticWebAssets.Manifest.cache
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\staticwebassets\EFlow.UI.StaticWebAssets.xml
-D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.MvcApplicationPartsAssemblyInfo.cs
-D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.MvcApplicationPartsAssemblyInfo.cache
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.RazorAssemblyInfo.cache
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.RazorAssemblyInfo.cs
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.AssemblyInfoInputs.cache
@@ -457,3 +455,6 @@ D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.Views.pdb
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.csproj.CopyComplete
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.dll
 D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.pdb
+D:\Project\eakis.com\eakis\EFlow.UI\bin\Debug\netcoreapp3.0\Npgsql.dll
+D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.MvcApplicationPartsAssemblyInfo.cs
+D:\Project\eakis.com\eakis\EFlow.UI\obj\Debug\netcoreapp3.0\EFlow.UI.MvcApplicationPartsAssemblyInfo.cache

@@ -32,13 +32,13 @@ namespace EFlow.Infrastructure.Database
             //configuration.AddMapping(domainMapping);
             #endregion
             var configuration = Fluently.Configure()
-                .Database(MsSqlConfiguration.MsSql2012.ConnectionString(connectionString).ShowSql())
+                .Database(PostgreSQLConfiguration.Standard.ConnectionString(connectionString).ShowSql())
                 .Mappings(m => m.FluentMappings.AddFromAssemblyOf<UsersMap>()
                                                .AddFromAssemblyOf<PackageMap>()
                                                .AddFromAssemblyOf<DiagramGroupMap>()
                                                .AddFromAssemblyOf<MailGroupMap>()
                                                .AddFromAssemblyOf<DiagramMap>())
-                .ExposeConfiguration(cfg => new SchemaExport(cfg).Create(false, false));
+                .ExposeConfiguration(BuildSchema);;
 
             var sessionFactory = configuration.BuildSessionFactory();
             
@@ -46,6 +46,11 @@ namespace EFlow.Infrastructure.Database
             services.AddScoped(factory => sessionFactory.OpenSession());
             
             return services;
+        }
+
+        private static void BuildSchema(NHibernate.Cfg.Configuration config)
+        {
+            new SchemaUpdate(config).Execute(false, true);
         }
     }
 }
